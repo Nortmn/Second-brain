@@ -1,3 +1,4 @@
+[[Lesson 04 - Entities and attributes]] - теория
 ## Часть 1
 
 Выбери **5 сущностей**.
