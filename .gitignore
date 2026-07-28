@@ -1,7 +1,5 @@
 .obsidian/workspace.json
-
-.trash/
-
+.obsidian/graph.json
 .DS_Store
-
+.trash/
 *.log
