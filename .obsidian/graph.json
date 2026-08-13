@@ -17,6 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.7358110384272395,
-  "close": false
+  "scale": 1.0896141151450103,
+  "close": true
 }
